@@ -12,7 +12,7 @@ Zen UI is live in the Obsidian community store (1.1.4, GitHub release with main.
 AGENTS.md ## Unattended. Pushing a tag = public release; always gated.
 
 ## Waiting on Merlin
-1. Release 1.1.9 with the tab row fix (main is local, unpushed) - rec: release now - branch: main
+(none)
 
 ## Queue
 
@@ -71,4 +71,4 @@ do not touch: settings keys/defaults, behavior, release files, GitHub
 timebox: 45 min
 
 ## Rundown
-~700 downloads (Merlin, 2026-10-22). Reddit feedback: theme-only option, split Git into its own plugin. Decided: keep one plugin, Git tab opt-in, released 1.1.7. 1.1.8 released 2026-11-17: Only in Zen mode, reset button, Windows window buttons fix. Q8 tab spacing merged on main, unreleased.
+~700 downloads (Merlin, 2026-10-22). Reddit feedback: theme-only option, split Git into its own plugin. Decided: keep one plugin, Git tab opt-in, released 1.1.7. 1.1.8 released 2026-11-17: Only in Zen mode, reset button, Windows window buttons fix. 1.1.9 released 2026-11-17: settings tab row fix. Queue empty; waiting on #2 reporter's Windows test.
