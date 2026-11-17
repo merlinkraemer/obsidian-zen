@@ -42,3 +42,4 @@
 2026-11-17 06:02 orchestrator Q8 blocked: f392d7c on drain/Q8-20261117, build rerun green, installed in Mac test vault; waits on Merlin's look
 2026-11-17 06:05 orchestrator Q8 landed: c9329d6 on main after Merlin's look; worktrees removed, branches kept
 2026-11-17 06:06 orchestrator - landed: released 1.1.9 (ed70c91) with Merlin's go, workflow green, 3 assets
+2026-11-17 07:58 orchestrator - decided: state refresh per PM request (Merlin: make docs/state up to date); landed queue entries compacted, ship target 1.1.9, no open decisions
