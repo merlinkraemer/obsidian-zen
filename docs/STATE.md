@@ -18,6 +18,7 @@ AGENTS.md ## Unattended. Pushing a tag = public release; always gated.
 Empty. Landed (details in journal): Q1 PR #1 drag-file-tree, Q2 CI build, Q3 release checklist, Q4 settings tabs, Q5 Git tab opt-in, Q6 Windows window buttons (#2), Q7 reset button + Only in Zen mode (#3), Q8 settings tab row spacing.
 
 ## Rundown
-1.1.8 (2026-11-17): Only in Zen mode, reset to Obsidian defaults, Windows window buttons fix. 1.1.9: settings tab row inset in Obsidian 1.15 cards. Replies posted on #2 and #3; both issues still open. #2 fix is unverified on Windows; waiting on the reporter.
-main = home branch, released at 1.1.9 (ed70c91); local docs commits ahead of origin, unpushed. No worktrees. Kept merged branches: drain/Q6b, drain/Q7, drain/Q8, test/q6-q7; drain/Q6-20261106 is a discarded attempt; feat/drag-file-tree is old PR #1 work.
-Mac test vault: mbp ~/dev/build/zen-test-vault (only zen-ui). Old iCloud vault plugin backup: mbp ~/dev/build/zen-ui-backup-20261106 (iCloud vault still runs the pre-release test build until the store update lands).
+1.1.8 (2026-11-17): Only in Zen mode, reset to Obsidian defaults, Windows window buttons fix. 1.1.9 (2026-11-17): settings tab row inset in Obsidian 1.15 cards.
+Issues: #2 closed 2026-11-17 (completed) without a Windows confirmation from the reporter; #3 open, reply posted, no answer from the author yet. No open PRs.
+main = home branch, released at 1.1.9 (ed70c91); 4 local docs commits ahead of origin, unpushed. No worktrees, no workers. Kept merged branches: drain/Q6b, drain/Q7, drain/Q8, test/q6-q7; drain/Q6-20261106 discarded attempt; feat/drag-file-tree old PR #1 work.
+Mac: test vault mbp ~/dev/build/zen-test-vault (only zen-ui). iCloud vault still runs the pre-release test build (manifest says 1.1.7); updating to 1.1.9 from the store fixes that. Backup: mbp ~/dev/build/zen-ui-backup-20261106.
