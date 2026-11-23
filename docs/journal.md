@@ -43,3 +43,4 @@
 2026-11-17 06:05 orchestrator Q8 landed: c9329d6 on main after Merlin's look; worktrees removed, branches kept
 2026-11-17 06:06 orchestrator - landed: released 1.1.9 (ed70c91) with Merlin's go, workflow green, 3 assets
 2026-11-17 07:58 orchestrator - decided: state refresh per PM request (Merlin: make docs/state up to date); landed queue entries compacted, ship target 1.1.9, no open decisions
+2026-11-23 04:16 orchestrator - decided: CLAUDE.md Orchestrator block -> 2-line stub, lab2 reference gone (review E2/E3, Merlin's yes in this thread)
