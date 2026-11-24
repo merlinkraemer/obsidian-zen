@@ -45,3 +45,4 @@
 2026-11-17 07:58 orchestrator - decided: state refresh per PM request (Merlin: make docs/state up to date); landed queue entries compacted, ship target 1.1.9, no open decisions
 2026-11-23 04:16 orchestrator - decided: CLAUDE.md Orchestrator block -> 2-line stub, lab2 reference gone (review E2/E3, Merlin's yes in this thread)
 2026-11-23 04:21 orchestrator - decided: state check per PM (Merlin's ask 23 Nov); #2 closed 2026-11-17, #3 still open, nothing running
+2026-11-24 04:55 orchestrator - landed: cleanup round (4 merged branches deleted, refs pruned, scratch cleared, CI green)
