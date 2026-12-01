@@ -47,3 +47,4 @@
 2026-11-23 04:21 orchestrator - decided: state check per PM (Merlin's ask 23 Nov); #2 closed 2026-11-17, #3 still open, nothing running
 2026-11-24 04:55 orchestrator - landed: cleanup round (4 merged branches deleted, refs pruned, scratch cleared, CI green)
 2026-11-24 04:57 orchestrator - landed: pushed 6 docs commits to main with Merlin's go
+2026-12-01 23:45 orchestrator - decided: thread moved from Mac app to Omarchy; rundown given, queue empty, #3 still silent
