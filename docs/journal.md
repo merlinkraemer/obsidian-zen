@@ -50,3 +50,4 @@
 2026-12-01 23:45 orchestrator - decided: thread moved from Mac app to Omarchy; rundown given, queue empty, #3 still silent
 2026-12-01 23:59 orchestrator - landed: pushed docs commits to main with Merlin's go ("Yes, push")
 2026-12-01 00:02 orchestrator - decided: deleted local branches drain/Q6-20261106 (7b03beb) and feat/drag-file-tree (2cead02) with Merlin's go ("Yes, delete both")
+2026-12-02 03:31 orchestrator - landed: 1.1.10 released by the Omarchy setup thread with Merlin's go ("its my own plugin. lets ship it"): Tabs side setting, ad4a361 + e95e39f, tag 1.1.10, workflow green, 3 assets; PM inbox 4e648368edb6 handled
