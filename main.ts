@@ -27,6 +27,7 @@ interface ZenSettings {
   roomySidebar: boolean;
   showTreeLines: boolean;
   defaultLeftSidebarTabs: boolean;
+  sidebarTabsSide: "left" | "right";
   // Sidebar header
   dailyNoteButton: boolean;
   showFilesTab: boolean;
@@ -66,6 +67,7 @@ const DEFAULT_SETTINGS: ZenSettings = {
   roomySidebar: true,
   showTreeLines: false,
   defaultLeftSidebarTabs: false,
+  sidebarTabsSide: "left",
   dailyNoteButton: true,
   showFilesTab: true,
   showSearchTab: true,
@@ -95,7 +97,7 @@ const DEFAULT_SETTINGS: ZenSettings = {
 
 const OBSIDIAN_DEFAULTS: Omit<
   ZenSettings,
-  "onlyInZenMode" | "zenBackup" | "scrollOffsetPercentage" | "scrollOffsetValue"
+  "onlyInZenMode" | "zenBackup" | "scrollOffsetPercentage" | "scrollOffsetValue" | "sidebarTabsSide"
 > = {
   tabHeaderBottom: false,
   tabHeaderRightAlign: false,
@@ -521,6 +523,11 @@ export default class ObsidianZenPlugin extends Plugin {
   }
 
   /** Put the Sync tab in the same tab group as Files (or Search), wherever that sidebar is. */
+  sidebarLeaf(split: boolean) {
+    const ws = this.app.workspace;
+    return this.settings.sidebarTabsSide === "right" ? ws.getRightLeaf(split) : ws.getLeftLeaf(split);
+  }
+
   async placeSyncTab() {
     const ws = this.app.workspace;
     const anchor =
@@ -531,7 +538,7 @@ export default class ObsidianZenPlugin extends Plugin {
     existing.forEach((l) => l.detach());
     const leaf = group
       ? ws.createLeafInParent(group, (group as unknown as { children: unknown[] }).children.length)
-      : ws.getLeftLeaf(false);
+      : this.sidebarLeaf(false);
     await leaf?.setViewState({ type: SYNC_VIEW_TYPE, active: false });
   }
 
@@ -667,7 +674,7 @@ export default class ObsidianZenPlugin extends Plugin {
 
     const ensure = async (type: string, active: boolean) => {
       if (ws.getLeavesOfType(type).length > 0) return;
-      const leaf = ws.getLeftLeaf(true);
+      const leaf = this.sidebarLeaf(true);
       if (leaf) await leaf.setViewState({ type, active });
     };
     if (this.settings.showFilesTab) await ensure("file-explorer", true);
@@ -901,6 +908,24 @@ class ZenSettingTab extends PluginSettingTab {
 
     return GROUP_ORDER.map((group) => {
       const rows: SettingRow[] = [];
+
+      if (group === "Sidebar tabs") {
+        rows.push({
+          name: "Tabs side",
+          desc: "Which sidebar gets the tabs when they have to be created, e.g. in a new vault or on a new device.",
+          render: (setting) => {
+            setting.addDropdown((d) =>
+              d
+                .addOptions({ left: "Left", right: "Right" })
+                .setValue(s.sidebarTabsSide)
+                .onChange((v) => {
+                  s.sidebarTabsSide = v === "right" ? "right" : "left";
+                  void save();
+                })
+            );
+          },
+        });
+      }
 
       if (group === "Sidebar layout") {
         rows.push({
