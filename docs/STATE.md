@@ -1,9 +1,9 @@
 # obsidian-zen — state
 
-_Updated: 2026-12-02 by orchestrator on dev (Omarchy thread). Live state only, max ~80 lines. History → docs/journal.md._
+_Updated: 2026-12-04 by orchestrator on dev (Omarchy thread). Live state only, max ~80 lines. History → docs/journal.md._
 
 ## Direction
-Not in Compass (~/dev/brief/baseline.md missing on dev). Thread runs on dev since 2026-11-06 (moved from lab2; lab2 copy left in place, stale). Maintenance mode: plugin is shipped; keep it healthy, answer contributors, cut releases when Merlin says.
+Not in Compass (~/dev/brief/baseline.md missing on dev). Thread runs on dev since 2026-11-06 (moved from lab2; lab2 copy left in place, stale). Stage: maintenance (Merlin's triage 2026-12-04, via PM): bugfixes only, no new features. Plugin is shipped; keep it healthy, answer contributors, cut releases when Merlin says.
 
 ## Ship target
 Zen UI is live in the Obsidian community store at 1.1.10 (GitHub release with main.js/manifest.json/styles.css). Done for the current queue: issues #2 and #3 answered and shipped (1.1.8), settings tab row fixed (1.1.9), Tabs side setting (1.1.10).
